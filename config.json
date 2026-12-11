@@ -1,0 +1,795 @@
+{
+  "title": "Krish's Christmas Hunt",
+  "wordle": {
+    "word": "BHASKAR",
+    "guesses": 7,
+    "hints": [
+      "ur mom lol",
+      "maiden"
+    ]
+  },
+  "connections": {
+    "mistakes": 4,
+    "groups": [
+      {
+        "name": "Cosmetic surgeries",
+        "color": "yellow",
+        "words": [
+          "PEEL",
+          "GRAFT",
+          "TUCK",
+          "JOB"
+        ]
+      },
+      {
+        "name": "Makeup brands",
+        "color": "green",
+        "words": [
+          "STREET ROAD",
+          "MACBOOK",
+          "FENTINACETATE",
+          "CRARE"
+        ]
+      },
+      {
+        "name": "Your pets",
+        "color": "blue",
+        "words": [
+          "SHILOH",
+          "LED",
+          "FIGHT",
+          "ACROSS HER"
+        ]
+      },
+      {
+        "name": "Designer brands",
+        "color": "purple",
+        "words": [
+          "HEARTS",
+          "SAINT",
+          "LAUREN",
+          "BERRY"
+        ]
+      }
+    ],
+    "hints": [
+      "street rhode...lol",
+      "what rhymes with night... what rhymes with mi... sorry almost gave it all away"
+    ]
+  },
+  "krillion": {
+    "prompts": [
+      {
+        "q": "Name a celebrity that has a makeup brand",
+        "answers": [
+          {
+            "n": "Rihanna",
+            "a": [
+              "riri",
+              "fenty",
+              "fenty beauty"
+            ],
+            "d": 1
+          },
+          {
+            "n": "Selena Gomez",
+            "a": [
+              "selena",
+              "rare beauty"
+            ],
+            "d": 1
+          },
+          {
+            "n": "Kylie Jenner",
+            "a": [
+              "kylie",
+              "kylie cosmetics"
+            ],
+            "d": 1
+          },
+          {
+            "n": "Hailey Bieber",
+            "a": [
+              "hailey",
+              "haley bieber",
+              "rhode"
+            ],
+            "d": 1
+          },
+          {
+            "n": "Kim Kardashian",
+            "a": [
+              "kim k",
+              "kim",
+              "skkn"
+            ],
+            "d": 1
+          },
+          {
+            "n": "Lady Gaga",
+            "a": [
+              "gaga",
+              "haus labs"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Ariana Grande",
+            "a": [
+              "ariana",
+              "rem beauty",
+              "r.e.m. beauty"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Huda Kattan",
+            "a": [
+              "huda",
+              "huda beauty"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Halsey",
+            "a": [
+              "about face",
+              "about-face"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Pharrell",
+            "a": [
+              "pharrell williams",
+              "humanrace"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Jennifer Lopez",
+            "a": [
+              "jlo",
+              "j lo",
+              "jlo beauty"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Victoria Beckham",
+            "a": [
+              "posh spice",
+              "victoria beckham beauty"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Millie Bobby Brown",
+            "a": [
+              "millie",
+              "florence by mills"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Alicia Keys",
+            "a": [
+              "keys soulcare"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Gwen Stefani",
+            "a": [
+              "gxve"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Jessica Alba",
+            "a": [
+              "honest beauty"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Drew Barrymore",
+            "a": [
+              "flower beauty"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Harry Styles",
+            "a": [
+              "pleasing"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Addison Rae",
+            "a": [
+              "item beauty"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Jaclyn Hill",
+            "a": [
+              "jaclyn cosmetics"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Charlotte Tilbury",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Machine Gun Kelly",
+            "a": [
+              "mgk",
+              "un/dn laqr"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Katrina Kaif",
+            "a": [
+              "katrina",
+              "kay beauty"
+            ],
+            "d": 10
+          }
+        ]
+      },
+      {
+        "q": "Name an influencer/YouTuber that got cancelled AND made an apology video",
+        "answers": [
+          {
+            "n": "James Charles",
+            "a": [
+              "james"
+            ],
+            "d": 1
+          },
+          {
+            "n": "Jeffree Star",
+            "a": [
+              "jeffrey star",
+              "jeffree"
+            ],
+            "d": 1
+          },
+          {
+            "n": "Logan Paul",
+            "a": [
+              "logan"
+            ],
+            "d": 1
+          },
+          {
+            "n": "Shane Dawson",
+            "a": [
+              "shane"
+            ],
+            "d": 1
+          },
+          {
+            "n": "David Dobrik",
+            "a": [
+              "dobrik"
+            ],
+            "d": 1
+          },
+          {
+            "n": "Laura Lee",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Tati Westbrook",
+            "a": [
+              "tati"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Jenna Marbles",
+            "a": [
+              "jenna"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Trisha Paytas",
+            "a": [
+              "trisha"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Nikita Dragun",
+            "a": [
+              "nikita"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Gabbie Hanna",
+            "a": [
+              "gabbie"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Jake Paul",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Brooke Houts",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "PewDiePie",
+            "a": [
+              "pewdiepie",
+              "pewds",
+              "felix kjellberg"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Manny MUA",
+            "a": [
+              "manny",
+              "manny gutierrez"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Tana Mongeau",
+            "a": [
+              "tana"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Myka Stauffer",
+            "a": [
+              "myka"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Olivia Jade",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Ellen DeGeneres",
+            "a": [
+              "ellen"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Mikayla Nogueira",
+            "a": [
+              "mikayla"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Colleen Ballinger",
+            "a": [
+              "colleen",
+              "miranda sings"
+            ],
+            "d": 10
+          }
+        ]
+      },
+      {
+        "q": "Name a GTA 6 character (not Jason or Lucia)",
+        "answers": [
+          {
+            "n": "Boobie Ike",
+            "a": [
+              "boobie"
+            ],
+            "d": 1
+          },
+          {
+            "n": "Raul Bautista",
+            "a": [
+              "raul"
+            ],
+            "d": 1
+          },
+          {
+            "n": "Dre'Quan Priest",
+            "a": [
+              "drequan",
+              "dre quan"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Real Dimez",
+            "a": [
+              "the real dimez",
+              "dimez"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Bae-Luxe",
+            "a": [
+              "bae luxe",
+              "baeluxe"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Roxy",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Brian Heder",
+            "a": [
+              "brian"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Cal Hampton",
+            "a": [
+              "cal"
+            ],
+            "d": 10
+          }
+        ]
+      },
+      {
+        "q": "Name a Bollywood movie you watched with Krish",
+        "answers": [
+          {
+            "n": "Dil Dhadakne Do",
+            "a": [
+              "dil dhadhakne do",
+              "ddd"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Dostana",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Dhurandhar",
+            "a": [
+              "dhurandar"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Dhurandhar 2",
+            "a": [
+              "dhurandar 2",
+              "dhurandhar two"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Yeh Jawaani Hai Deewani",
+            "a": [
+              "yjhd",
+              "yes jawani hai deewani",
+              "yeh jawani hai deewani",
+              "ye jawani hai diwani"
+            ],
+            "d": 10
+          }
+        ]
+      },
+      {
+        "q": "Name a PinkPantheress song",
+        "answers": [
+          {
+            "n": "Boy's a liar",
+            "a": [
+              "boys a liar",
+              "boys a liar pt 2",
+              "boy's a liar pt. 2"
+            ],
+            "d": 1
+          },
+          {
+            "n": "Just for me",
+            "a": [],
+            "d": 1
+          },
+          {
+            "n": "Pain",
+            "a": [],
+            "d": 1
+          },
+          {
+            "n": "Break It Off",
+            "a": [],
+            "d": 1
+          },
+          {
+            "n": "Mosquito",
+            "a": [],
+            "d": 1
+          },
+          {
+            "n": "Illegal",
+            "a": [],
+            "d": 1
+          },
+          {
+            "n": "Stateside",
+            "a": [],
+            "d": 1
+          },
+          {
+            "n": "Tonight",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Stars",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Girl Like Me",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Nice Ride",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Romeo",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Noises",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Nice to meet you",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Feel Complete",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "True Romance",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Ophelia",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Another Life",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Capable of love",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Bury me",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Internet Baby",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Do you miss me?",
+            "a": [
+              "do you miss me"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Where you are",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Picture in my mind",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Angel",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Take me home",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Last Valentines",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Just a waste",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "I must apologise",
+            "a": [
+              "i must apologize"
+            ],
+            "d": 3
+          },
+          {
+            "n": "Reason",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Nineteen",
+            "a": [
+              "19"
+            ],
+            "d": 3
+          },
+          {
+            "n": "All my friends know",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Noticed I cried",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Attracted to you",
+            "a": [],
+            "d": 3
+          },
+          {
+            "n": "Passion",
+            "a": [],
+            "d": 10
+          }
+        ]
+      },
+      {
+        "q": "What would print here: print(\"I love Krish Malik\")?",
+        "answers": [
+          {
+            "n": "I love Krish Malik",
+            "a": [],
+            "d": 10
+          }
+        ]
+      },
+      {
+        "q": "When is your anniversary with Krish?",
+        "answers": [
+          {
+            "n": "February 20",
+            "a": [
+              "feb 20",
+              "20 feb",
+              "20 february",
+              "february 20th",
+              "20th february",
+              "feb 20th",
+              "20th feb",
+              "2/20",
+              "02/20",
+              "20/2",
+              "20/02",
+              "2-20",
+              "20-02"
+            ],
+            "d": 10
+          }
+        ]
+      }
+    ]
+  },
+  "reveal": {
+    "heading": "Merry Christmas ❤️",
+    "message": "You did it!! All three games, done. Here's your present 💝",
+    "signoff": "Love, Krish 🎀"
+  },
+  "photos": {
+    "wordle": {
+      "src": "photos/IMG_3243.jpg",
+      "caption": "you + me 💕"
+    },
+    "connections": {
+      "src": "photos/IMG_3275.jpg",
+      "caption": "you found a new friend 🐈"
+    },
+    "krillion": {
+      "src": "photos/IMG_3354.jpg",
+      "caption": "one in a krishion ✨"
+    },
+    "reveal": [
+      {
+        "src": "photos/IMG_3712.jpg",
+        "caption": "my favorite person ❤️"
+      },
+      {
+        "src": "photos/IMG_3753.jpg",
+        "caption": "that look 😌"
+      }
+    ],
+    "giftcard": {
+      "src": "photos/giftcard.jpg",
+      "caption": "Sephora Gift Card"
+    }
+  },
+  "buddy": {
+    "src": "photos/avatar.png",
+    "intervalSeconds": 180,
+    "lines": [
+      "YEAH YEAH YEAH *BABY VOICE*",
+      "OH MY GOD *BABY VOICE*",
+      "YOU GOT THIS JIGGYPOO",
+      "ARE YOU EXCITED FOR YOUR PRESENT",
+      "KRISH IS THE BEST",
+      "IM THE GOAT",
+      "BRB, IM GOING TO EAT THE BUTTER CHICKEN CHALUPA MWAH",
+      "KRISH COME TO BED",
+      "KRISH CUDDLE ME",
+      "GO PISS QUEEN",
+      "GO POO QUEEN",
+      "KRISH IS THE BEST BF EVER",
+      "BRB GONNA WATCH LOVE ISLAND",
+      "BRB GONNA WATCH SOME BRIDGERTON LOL",
+      "BRB GONNA WATCH PEN15 EVEN THOUGH TS IS ASS",
+      "SO... WE'RE PLAYING GTA 6 LATER RIGHT?",
+      "WANNA GO GET MATCHA",
+      "WE SHOULD PLAY SCRABBLE LATER",
+      "ARE YOU MORE IN A CARBY MOOD OR PROTEINY MOOD",
+      "IM POOPING",
+      "IM PEEING",
+      "TONIGHT'S THE NIGHT",
+      "JENSEN HUANG... IM WATCHING YOU",
+      "NIGHT!!!!!!!!!!",
+      "KRISH, CAN YOU GO GET NIGHT",
+      "I SHOWER IN BOILING HOT WATER",
+      "CAN YOU GET MY LIP BALM",
+      "DID KRISH GIVE YOU THE GIFTS YET",
+      "BRB GONNA LISTEN TO SOME PINKPANTHERESS",
+      "OADIHJAIDHAIHDHWHWIDHI"
+    ]
+  }
+}
